@@ -26,7 +26,7 @@ pip install -r requirements.txt
 streamlit run app.py
 
 ## Links
-Live dashboard: 
+Live dashboard: https://customer-retention-analytics-hmzbkthldo9uzxaz8d45z9.streamlit.app/ 
 
 ## Tools
 Python, pandas, NumPy, scikit-learn, Matplotlib, Plotly, Streamlit
